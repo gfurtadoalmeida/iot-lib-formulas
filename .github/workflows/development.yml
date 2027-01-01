@@ -60,7 +60,7 @@ jobs:
         distribution: 'temurin'
 
     - name: Install Build Wrapper
-      uses: sonarsource/sonarqube-scan-action/install-build-wrapper@v8
+      uses: sonarsource/sonarqube-scan-action/install-build-wrapper@v9
 
     - name: Get CMake and Ninja
       uses: lukka/get-cmake@latest
@@ -78,7 +78,7 @@ jobs:
       run: .\project test-generate-report
 
     - name: SonarCloud Scan
-      uses: sonarsource/sonarqube-scan-action@v8
+      uses: sonarsource/sonarqube-scan-action@v9
       with:
         args: -Dsonar.organization=${{secrets.SONARCLOUD_ORGANIZATION}}
       env:
